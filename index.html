@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aircraft Viewer – 2x2 Grid + Extra Aircraft</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      background-color: #111827;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #e5e7eb;
+      padding: 24px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      color: #93c5fd;
+      text-align: center;
+    }
+
+    /* 2x2 grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+
+    .aircraft-box {
+      background: #1f2937;
+      padding: 12px;
+      border-radius: 12px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 50vh;
+      border: none;
+      border-radius: 12px;
+    }
+
+    /* Extra aircraft section */
+    .extra-section {
+      margin-top: 40px;
+      background: #1f2937;
+      padding: 20px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Aircraft Viewer – 2×2 Grid</h1>
+
+  <div class="grid">
+
+    <!-- Boeing 777 -->
+    <div class="aircraft-box">
+      <h2>Boeing 777-300ER</h2>
+      <iframe title="Boeing 777-300ER" frameborder="0" allowfullscreen mozallowfullscreen="true"
+        webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+        execution-while-out-of-viewport execution-while-not-rendered web-share
+        src="https://sketchfab.com/models/be25770697e64f1daef1cc3ad26d3ce7/embed?ui_theme=dark&dnt=1">
+      </iframe>
+    </div>
+
+    <!-- Boeing 787 -->
+    <div class="aircraft-box">
+      <h2>Boeing 787-8</h2>
+      <iframe title="Boeing_787_8" frameborder="0" allowfullscreen mozallowfullscreen="true"
+        webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+        execution-while-out-of-viewport execution-while-not-rendered web-share
+        src="https://sketchfab.com/models/51eb5f4ac0bd4704a201f1a5b255d881/embed?ui_theme=dark&dnt=1">
+      </iframe>
+    </div>
+
+    <!-- Boeing 737 -->
+    <div class="aircraft-box">
+      <h2>Boeing 737 – American Airlines</h2>
+      <iframe title="Boeing 737 American Airlines" frameborder="0" allowfullscreen mozallowfullscreen="true"
+        webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+        execution-while-out-of-viewport execution-while-not-rendered web-share
+        src="https://sketchfab.com/models/58a56d6c18864644910889539df4c571/embed?ui_theme=dark&dnt=1">
+      </iframe>
+    </div>
+
+    <!-- Airbus A321 -->
+    <div class="aircraft-box">
+      <h2>Airbus A321 – American Airlines</h2>
+      <iframe title="Airbus A-321 American Airlines" frameborder="0" allowfullscreen mozallowfullscreen="true"
+        webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+        execution-while-out-of-viewport execution-while-not-rendered web-share
+        src="https://sketchfab.com/models/fb1ab2fa58f14cb2a3ff4deaea5b862c/embed?ui_theme=dark&dnt=1">
+      </iframe>
+    </div>
+
+  </div>
+
+  <!-- EXTRA AIRCRAFT SECTION -->
+  <div class="extra-section">
+    <h2>Extra Aircraft – Airbus A340-600 (Lufthansa)</h2>
+    <iframe title="Lufthansa Airbus A340-600" frameborder="0" allowfullscreen mozallowfullscreen="true"
+      webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+      execution-while-out-of-viewport execution-while-not-rendered web-share
+      src="https://sketchfab.com/models/499ae6227c734f59a54c101a537ca6c7/embed?ui_theme=dark&dnt=1">
+    </iframe>
+  </div>
+
+</body>
+</html>
